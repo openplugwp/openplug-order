@@ -2,14 +2,14 @@
 /**
  * Plugin Name:       OPOrder
  * Description:       Put pages, posts, any other content and categories in the order you want, by dragging them in the lists of WordPress.
- * Version:           1.0.1
+ * Version:           1.1.0
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            OpenPlugWP
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       openplug-order
- * Update URI:        false
+ * Update URI:        https://openplugwp.com/plugins/openplug-order/
  *
  * @package OpenPlug\Order
  */
@@ -18,7 +18,7 @@ namespace OpenPlug\Order;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '1.0.1';
+const VERSION = '1.1.0';
 const NUMBER  = '_openplug_order';    // On a category: its place among the others.
 const OWN     = '_openplug_order_in_'; // On a category, with a content type: what is inside has an order of its own there.
 const LAST    = 'openplug_order_last'; // The last change, to take it back.

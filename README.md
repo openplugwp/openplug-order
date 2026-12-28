@@ -41,8 +41,9 @@ Without git: **Code → Download ZIP**, unzip it, rename the folder to `openplug
 - One option for the settings, and one with the last move, to undo it.
 - The order of pages, posts and other content is in the field WordPress has for it, "Order". The order inside a category is in the column WordPress has beside that link.
 - The order of categories is in a custom field of each.
-- It contacts no other server.
+- For its work it contacts no other server.
 - Deleting the plugin removes the settings, the order of categories and the orders inside them. The field "Order" of pages and posts stays: it belongs to WordPress, and a theme or another plugin may be using it.
+- The copy from openplugwp.com asks our site for the list of the new versions, when WordPress looks for its own. The list is the same for everybody: the question does not say which site asks, nor which plugins it has. `add_filter( 'openplug_updates', '__return_false' );` turns it off.
 
 ## What it leaves out
 
