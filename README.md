@@ -6,7 +6,7 @@ A handle appears on each row, in the lists of WordPress. Drag it, and visitors s
 
 Requires WordPress 6.4 and PHP 7.4, or newer. Tested up to WordPress 7.2. Part of OpenPlugWP: open source WordPress plugins, written from scratch.
 
-![Projects in their list, with a handle on each row](.github/screenshot.png)
+![All the products on one page, each with a handle to drag](.github/screenshot.png)
 
 ## What it does
 
